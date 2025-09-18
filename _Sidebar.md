@@ -1,6 +1,7 @@
 **[Wiki Home](Home)**
 
 - [[Maintenance]]
+  - [[Bridle v3.0]]
   - [[Bridle v2.7]]
   - [[Bridle v2.6]]
   - [[Bridle v2.5]]
