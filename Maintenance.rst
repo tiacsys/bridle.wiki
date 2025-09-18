@@ -24,6 +24,118 @@ List of supported features per release
 
    * - ..
        ..
+       .. Bridle v3.3
+       ..
+       ..
+       | `3.3 <br33_>`_ (`3.3 <zr33_>`_)
+       |
+       | `3.3.1 <br331_>`_ (`3.3.1 <zr331_>`_)
+       | :sup:`2023-06`
+       | `3.3.0 <br330_>`_ (`3.3.0 <zr330_>`_)
+       | :sup:`2023-03`
+       |
+     - | :code:`pip install`
+       |
+     - | `Module <https://bridle.tiac-systems.net/doc/3.3/zephyr/develop/modules.html>`__
+       | ┣ `Build <https://bridle.tiac-systems.net/doc/3.3/zephyr/develop/modules.html#module-integration-files-in-module>`__
+       | ┃ ┣\ :code:`cmake`
+       | ┃ ┣\ :code:`kconfig`
+       | ┃ ┗ `Settings <https://bridle.tiac-systems.net/doc/3.3/zephyr/develop/modules.html#build-settings>`__
+       | ┃ |nbsp| |nbsp| |nbsp| |nbsp| ┣\ :code:`module_ext_root`
+       | ┃ |nbsp| |nbsp| |nbsp| |nbsp| ┣\ :code:`board_root`
+       | ┃ |nbsp| |nbsp| |nbsp| |nbsp| ┣\ :code:`dts_root`
+       | ┃ |nbsp| |nbsp| |nbsp| |nbsp| ┣\ :code:`soc_root`
+       | ┃ |nbsp| |nbsp| |nbsp| |nbsp| ┗\ :code:`arch_root`
+       | ┗ `Twister <https://bridle.tiac-systems.net/doc/3.3/zephyr/develop/modules.html#twister-test-runner>`__
+       | |nbsp| |nbsp| |nbsp| |nbsp| ┣\ :code:`samples`
+       | |nbsp| |nbsp| |nbsp| |nbsp| ┣\ :code:`boards`
+       | |nbsp| |nbsp| |nbsp| |nbsp| ┗\ :code:`tests`
+       |
+       | **SoC:**
+       | `STM32F777XX <https://github.com/tiacsys/bridle/blob/v3.3-branch/soc/arm/stm32f767xx/Kconfig#L21>`__
+       |
+     - |
+       |
+       |
+       |
+       |
+       |
+       |
+       |
+       |
+       | :code:`west bridle-export`
+       | $\\small\\textcolor{red}{\\textsf{may cause conflicts with}}$
+       | $\\small\\textcolor{red}{\\textsf{later Bridle releases}}$
+       |
+       |
+       |
+       |
+       | **Custody:**
+       | `Zephyr <https://github.com/tiacsys/zephyr/tree/tiacsys/v3.3-branch>`__
+       |
+     - | `BRIDLEVERSION <https://github.com/tiacsys/bridle/blob/v3.3-branch/cmake/modules/bridle/version.cmake>`__
+       | `version.h <https://github.com/tiacsys/bridle/blob/v3.3-branch/cmake/gen_version_h.cmake>`__
+       |
+       | `Required Tools <https://github.com/tiacsys/bridle/blob/v3.3-branch/cmake/modules/bridle/requirements.cmake>`__
+       | `Toolchain Guard <https://github.com/tiacsys/bridle/blob/v3.3-branch/cmake/modules/bridle/toolchain.cmake>`__
+       | `Doc Tools <https://github.com/tiacsys/bridle/blob/v3.3-branch/cmake/modules/bridle/doc.cmake>`__
+       |
+       | `Bridle Modules <https://github.com/tiacsys/bridle/blob/v3.3-branch/cmake/modules/bridle/default.cmake>`__
+       |
+       | `Bridle Package <https://github.com/tiacsys/bridle/tree/v3.3-branch/share/bridle-package/cmake>`__
+       | `Zephyr Package <https://github.com/tiacsys/bridle/blob/v3.3-branch/share/zephyrbuild-package/cmake/ZephyrBuildConfig.cmake>`__
+       |
+     - | **DOCSET:**
+         `Bridle <https://github.com/tiacsys/bridle/blob/v3.3-branch/doc/CMakeLists.txt#L412>`__,
+         `Zephyr <https://github.com/tiacsys/bridle/blob/v3.3-branch/doc/CMakeLists.txt#L309>`__,
+         `Devicetree Bindings <https://github.com/tiacsys/bridle/blob/v3.3-branch/doc/CMakeLists.txt#L356>`__,
+         `Kconfig Reference <https://github.com/tiacsys/bridle/blob/v3.3-branch/doc/CMakeLists.txt#L365>`__
+       |
+       | :code:`{API}`\ -gen: `Sphinx <https://github.com/tiacsys/bridle/blob/v3.3-branch/doc/bridle/conf.py#L102>`__
+       | :code:`{S}`\ to\ :code:`{B}`: `Sphinx <https://github.com/tiacsys/bridle/blob/v3.3-branch/doc/bridle/conf.py#L104>`__
+       |
+       | **Bridle files:**
+         `Link Roles <https://github.com/tiacsys/bridle/blob/v3.3-branch/doc/_extensions/bridle/link-roles.py>`__
+       |
+       | **API and Kconfig bridge:**
+         `Interbreathe <https://github.com/tiacsys/bridle/blob/v3.3-branch/doc/_extensions/interbreathe>`__,
+         `Options from Kconfig <https://github.com/tiacsys/bridle/blob/v3.3-branch/doc/_extensions/bridle/options_from_kconfig.py>`__
+       |
+       | **Sphinx files:**
+         `TSN Include <https://github.com/tiacsys/bridle/tree/v3.3-branch/doc/_extensions/tsn_include>`__,
+         `Inventory <https://github.com/tiacsys/bridle/blob/v3.3-branch/doc/_extensions/bridle/inventory_builder.py>`__,
+         `Manifest Revisions <https://github.com/tiacsys/bridle/blob/v3.3-branch/doc/_extensions/bridle/manifest_revisions_table.py>`__
+       |
+     - | **License:**
+       | Apache-2.0
+       | Permissive
+       |
+       | **Merge:**
+       | Conflicts
+       |
+       | **Manifest:**
+       | Compare
+       | DNM Labeling
+       |
+       | **Compliance:**
+       | Codeowners
+       | MaintainersFormat
+       | Gitlint
+       | YAMLLint
+       | Devicetree
+       | KconfigBasic
+       | Pylint
+       | Identity
+       | Nits
+       | ImageSize
+       | BinaryFiles
+       |
+       | **Tests:**
+       | Shield Integration
+       | HiL Integration
+
+   * - ..
+       ..
        .. Bridle v3.2
        ..
        ..
@@ -692,6 +804,73 @@ List of used third-party components per release
 
    * - ..
        ..
+       .. Bridle v3.3
+       ..
+       ..
+       | `3.3 <br33_>`_
+       | :sup:`2023-06`
+       |
+       |
+       | `RN <br33rn_>`_
+       | `RQ <br33rqt_>`_
+       | `GS <br33gs_>`_
+       |
+     - .. West
+       | `1.0.1 <west101_>`_
+       | :sup:`2023-06`
+       |
+       |
+       | `RN <west101rn_>`_
+       |
+       |
+     - .. Zephyr
+       | `3.3 <zr33_>`_
+       | :sup:`2023-02`
+       | $\\large\\textcolor{red}{\\textsf{EOL}}$
+       |
+       | `RN <zr33rn_>`_
+       |
+       | `GS <zr33gs_>`_
+       |
+     - .. west list | grep hal
+       | libmetal
+       | CMSIS v5
+       |
+       | Atmel
+       | Altera
+       | Espressif
+       | Nordic
+       | NXP
+       | Raspberry Pico
+       | ST
+       | STM32
+       | Xtensa
+     - .. west list | grep lib
+       | OpenAMP
+       | OpenThread
+       | LoRaWANNode
+       | CANopenNode
+       | LVGL
+       | LC3Codec
+       | Picolibc
+       | CHRE
+     - .. west list | grep crypto
+       .. west list | grep boot
+       .. west list | grep tee
+       | mbedTLS
+       | TinyCrypt
+     - .. west list | grep fs
+       | FatFs
+       | LittleFs
+     - .. west list | grep debug
+       | Segger RTT/SV
+       | MIPI SyS-T
+     - .. west list | grep tools
+       | EDTT
+       | NETTools
+
+   * - ..
+       ..
        .. Bridle v3.2
        ..
        ..
@@ -1095,6 +1274,56 @@ List of required tools per release
      - CMake_
      - DTC_ (Device Tree Compiler)
      - Zephyr SDK [#]_
+
+   * - ..
+       ..
+       .. Bridle v3.3
+       ..
+       ..
+       | `3.3 <br33_>`_ (`3.3 <zr33_>`_)
+       |
+       | `3.3.1 <br331_>`_ (`3.3.1 <zr331_>`_)
+       | :sup:`2023-06`
+       | `3.3.0 <br330_>`_ (`3.3.0 <zr330_>`_)
+       | :sup:`2023-03`
+
+     - :used: `3.8.2 <py382_>`_ … `3.8.10 <py3810_>`_
+       :`Bridle <br33rqt_>`__: >= `3.8 <py380_>`_
+       :`Zephyr <zr33lpy_>`__: >= `3.8 <py380_>`_
+
+       .. rubric:: provides:
+
+       :West_:   `1.0.1 <west101_>`_
+       :Sphinx_: `5.3.0 <spx530_>`_
+
+     - :used: `3.20.5 <cm3205_>`_ … `3.24.1 <cm3241_>`_
+       :`Bridle <br33rqt_>`__: >= `3.20.0 <cm3200_>`_
+       :`Zephyr <zr33lcm_>`__: >= `3.20.0 <cm3200_>`_
+
+       .. rubric:: requires:
+
+       :Ninja_:   `1.8.2 <ninja182_>`_ … `1.10.0 <ninja1100_>`_
+       :Doxygen_: >= `1.9.1 <dxg191_>`_
+
+     - :used: `1.4.7 <dtc147_>`_ … `1.6.0 <dtc160_>`_
+       :`Bridle <br33rqt_>`__: >= `1.4.6 <dtc146_>`_
+       :`Zephyr <zr33ldtc_>`__: >= `1.4.6 <dtc146_>`_
+
+     - :used: `0.15.1 <zrsdk0151_>`_ … `0.15.2 <zrsdk0152_>`_
+       :`Bridle <br33rqt_>`__: >= `0.15.1 <zrsdk0151_>`_
+       :`Zephyr <zr33lzrsdk_>`__: == `0.15.2 <zrsdk0152_>`_
+
+       .. rubric:: provides:
+
+       :Binutils_: 2.38\ :strong:`⨹`
+       :GCC_:      12.1.0\ :strong:`⨹`
+       :GDB_:      12.1\ :strong:`⨹`
+       :Newlib_:   3.3.0\ :strong:`⨹`
+       :DTC_:      `1.6.0 <dtc160_>`_
+       :QEMU_:     | `7.0.0 <qemu700_>`_\ :strong:`⨹`
+                   | `5.1.0 <qemu510_>`_\ :strong:`⨹`
+       :OpenOCD_:  `0.11.0 <oocd0110_>`_\ :strong:`⨹`
+       :BOSSA_:    `1.9.1 <bossa191_>`_\ :strong:`⨹`
 
    * - ..
        ..
@@ -4769,6 +4998,13 @@ List of required tools per release
 .. _br32rn: https://bridle.tiac-systems.net/doc/3.2/bridle/release_notes.html
 .. _br32gs: https://bridle.tiac-systems.net/doc/3.2/bridle/getting_started.html
 .. _br32rqt: https://bridle.tiac-systems.net/doc/3.2/bridle/gs_recommended_versions.html#required-tools
+.. Bridle v3.3
+.. _br33: https://bridle.tiac-systems.net/doc/3.3/bridle/index.html
+.. _br330: https://bridle.tiac-systems.net/doc/3.3.0/bridle/index.html
+.. _br331: https://bridle.tiac-systems.net/doc/3.3.1/bridle/index.html
+.. _br33rn: https://bridle.tiac-systems.net/doc/3.3/bridle/release_notes.html
+.. _br33gs: https://bridle.tiac-systems.net/doc/3.3/bridle/getting_started.html
+.. _br33rqt: https://bridle.tiac-systems.net/doc/3.3/bridle/gs_recommended_versions.html#required-tools
 
 .. |Clang| replace:: *Clang*
 .. _Clang: https://clang.llvm.org/
@@ -5335,6 +5571,16 @@ List of required tools per release
 .. _zr32lcm: https://bridle.tiac-systems.net/doc/3.2/zephyr/develop/getting_started/installation_linux.html#cmake
 .. _zr32ldtc: https://bridle.tiac-systems.net/doc/3.2/zephyr/develop/getting_started/installation_linux.html#dtc-device-tree-compiler
 .. _zr32lzrsdk: https://bridle.tiac-systems.net/doc/3.2/zephyr/develop/getting_started/installation_linux.html#install-the-zephyr-software-development-kit-sdk
+.. Zephyr v3.3
+.. _zr33: https://bridle.tiac-systems.net/doc/3.3/zephyr/index.html
+.. _zr330: https://bridle.tiac-systems.net/doc/3.3.0/zephyr/index.html
+.. _zr331: https://bridle.tiac-systems.net/doc/3.3.1/zephyr/index.html
+.. _zr33rn: https://bridle.tiac-systems.net/doc/3.3/zephyr/releases/index.html
+.. _zr33gs: https://bridle.tiac-systems.net/doc/3.3/zephyr/develop/getting_started/index.html
+.. _zr33lpy: https://bridle.tiac-systems.net/doc/3.3/zephyr/develop/getting_started/installation_linux.html#python
+.. _zr33lcm: https://bridle.tiac-systems.net/doc/3.3/zephyr/develop/getting_started/installation_linux.html#cmake
+.. _zr33ldtc: https://bridle.tiac-systems.net/doc/3.3/zephyr/develop/getting_started/installation_linux.html#dtc-device-tree-compiler
+.. _zr33lzrsdk: https://bridle.tiac-systems.net/doc/3.3/zephyr/develop/getting_started/installation_linux.html#install-the-zephyr-software-development-kit-sdk
 
 .. _`Zephyr SDK`: https://github.com/zephyrproject-rtos/sdk-ng?tab=readme-ov-file
 .. _zrsdk0100: https://github.com/zephyrproject-rtos/sdk-ng/releases/tag/v0.10.0
