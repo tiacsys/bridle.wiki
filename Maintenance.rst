@@ -27,6 +27,153 @@ List of supported features per release
        .. Bridle v4.2
        ..
        ..
+       | `4.3 <br43_>`_ (`4.3 <zr43_>`_)
+       |
+       | `4.3.0 <br430_>`_ (`4.3.0 <zr430_>`_)
+       | :sup:`2025-12`
+       |
+     - | :code:`west packages pip`
+       |
+     - | `Module <https://bridle.tiac-systems.net/doc/4.3/zephyr/develop/modules.html>`__
+       | ┣ `Build <https://bridle.tiac-systems.net/doc/4.3/zephyr/develop/modules.html#module-integration-files-in-module>`__
+       | ┃ ┣\ :code:`cmake`
+       | ┃ ┣\ :code:`kconfig`
+       | ┃ ┗ `Settings <https://bridle.tiac-systems.net/doc/4.3/zephyr/develop/modules.html#build-settings>`__
+       | ┃ |nbsp| |nbsp| |nbsp| |nbsp| ┣\ :code:`module_ext_root`
+       | ┃ |nbsp| |nbsp| |nbsp| |nbsp| ┣\ :code:`snippet_root`
+       | ┃ |nbsp| |nbsp| |nbsp| |nbsp| ┣\ :code:`board_root`
+       | ┃ |nbsp| |nbsp| |nbsp| |nbsp| ┣\ :code:`dts_root`
+       | ┃ |nbsp| |nbsp| |nbsp| |nbsp| ┣\ :code:`soc_root`
+       | ┃ |nbsp| |nbsp| |nbsp| |nbsp| ┗\ :code:`arch_root`
+       | ┣ `Package Managers <https://bridle.tiac-systems.net/doc/4.3/zephyr/develop/modules.html#package-manager-dependencies>`__
+       | ┃ ┗ `PIP <https://bridle.tiac-systems.net/doc/4.3/zephyr/develop/modules.html#python-pip>`__
+       | ┃ |nbsp| |nbsp| |nbsp| |nbsp| ┗\ :code:`requirement-`\ …
+       | ┃ |nbsp| |nbsp| |nbsp| |nbsp| |nbsp| |nbsp| :code:`files`
+       | ┗ `Twister <https://bridle.tiac-systems.net/doc/4.3/zephyr/develop/modules.html#twister-test-runner>`__
+       | |nbsp| |nbsp| |nbsp| |nbsp| ┣\ :code:`samples`
+       | |nbsp| |nbsp| |nbsp| |nbsp| ┣\ :code:`boards`
+       | |nbsp| |nbsp| |nbsp| |nbsp| ┗\ :code:`tests`
+       |
+       | **SoC:**
+       | `STM32F777XX <https://github.com/tiacsys/bridle/blob/v4.2-branch/soc/st/stm32/stm32f7x/Kconfig.soc#L6>`__
+       |
+     - |
+       |
+       |
+       |
+       |
+       |
+       |
+       |
+       |
+       |
+       |
+       | :code:`west bridle-export`
+       |
+       |
+       |
+       |
+       |
+       |
+       |
+       |
+       |
+       | **Custody:**
+       | `Zephyr <https://github.com/tiacsys/zephyr/tree/tiacsys/v4.3-branch>`__
+       | `CANnectivity <https://github.com/tiacsys/cannectivity/tree/tiacsys/v1.3-branch>`__
+       | `UBXLib (U-Blox) <https://github.com/tiacsys/ubxlib/tree/62c0021cbf079b43cdd9a219e9b10b49ea616e19>`__
+       |
+     - | `BRIDLEVERSION <https://github.com/tiacsys/bridle/blob/v4.3-branch/cmake/modules/bridle/version.cmake>`__
+       | `version.h <https://github.com/tiacsys/bridle/blob/v4.3-branch/cmake/gen_version_h.cmake>`__
+       |
+       | `Required Tools <https://github.com/tiacsys/bridle/blob/v4.3-branch/cmake/modules/bridle/requirements.cmake>`__
+       | `Toolchain Guard <https://github.com/tiacsys/bridle/blob/v4.3-branch/cmake/modules/bridle/toolchain.cmake>`__
+       | `Doc Tools <https://github.com/tiacsys/bridle/blob/v4.3-branch/cmake/modules/bridle/doc.cmake>`__
+       | `Boards Extens. <https://github.com/tiacsys/bridle/blob/v4.3-branch/cmake/modules/bridle/boards_extensions.cmake>`__
+       | `Boards Deprec. <https://github.com/tiacsys/bridle/blob/v4.3-branch/cmake/modules/bridle/boards_deprecated.cmake>`__
+       |
+       | `Bridle Modules <https://github.com/tiacsys/bridle/blob/v4.3-branch/cmake/modules/bridle/default.cmake>`__
+       |
+       | `Bridle Package <https://github.com/tiacsys/bridle/tree/v4.3-branch/share/bridle-package/cmake>`__
+       | `Zephyr Package <https://github.com/tiacsys/bridle/blob/v4.3-branch/share/zephyrbuild-package/cmake/ZephyrBuildConfig.cmake>`__
+       |
+     - | **DOCSET:**
+         `Bridle <https://github.com/tiacsys/bridle/blob/v4.3-branch/doc/CMakeLists.txt#L513>`__,
+         `Zephyr <https://github.com/tiacsys/bridle/blob/v4.3-branch/doc/CMakeLists.txt#L347>`__,
+         `Devicetree Bindings <https://github.com/tiacsys/bridle/blob/v4.3-branch/doc/CMakeLists.txt#L436>`__,
+         `Kconfig Reference <https://github.com/tiacsys/bridle/blob/v4.3-branch/doc/CMakeLists.txt#L449>`__,
+         `CANnectivity <https://github.com/tiacsys/bridle/blob/v4.3-branch/doc/CMakeLists.txt#L456>`__
+       |
+       | **TURBO:**
+         :code:`DT`,
+         :code:`HW_FEATURES`
+       |
+       | :code:`{API}`\ -gen: `Sphinx <https://github.com/tiacsys/bridle/blob/v4.3-branch/doc/bridle/conf.py#L180>`__
+       | :code:`{API}`\ -ref: `Sphinx <https://github.com/tiacsys/bridle/blob/v4.3-branch/doc/bridle/conf.py#L181>`__
+       | :code:`{API}`\ -tip: `Sphinx <https://github.com/tiacsys/bridle/blob/v4.3-branch/doc/bridle/conf.py#L182>`__
+       | :code:`{S}`\ to\ :code:`{B}`: `Sphinx <https://github.com/tiacsys/bridle/blob/v4.3-branch/doc/bridle/conf.py#L185>`__
+       |
+       | **Bridle files:**
+         `Link Roles <https://github.com/tiacsys/bridle/blob/v4.3-branch/doc/_extensions/bridle/link-roles.py>`__
+       |
+       | **API and Kconfig bridge:**
+         `API Overview <https://github.com/tiacsys/bridle/blob/v4.3-branch/doc/_extensions/bridle/api_overview.py>`__,
+         `Options from Kconfig <https://github.com/tiacsys/bridle/blob/v4.3-branch/doc/_extensions/bridle/options_from_kconfig.py>`__
+       |
+       | **Sphinx files:**
+         `TSN Include <https://github.com/tiacsys/bridle/tree/v4.3-branch/doc/_extensions/tsn_include>`__,
+         `Inventory <https://github.com/tiacsys/bridle/blob/v4.3-branch/doc/_extensions/bridle/inventory_builder.py>`__,
+         `Tables from Rows or Sample YAML <https://github.com/tiacsys/bridle/blob/v4.3-branch/doc/_extensions/bridle/table_from_rows.py>`__,
+         `Manifest Projects <https://github.com/tiacsys/bridle/blob/v4.3-branch/doc/_extensions/bridle/manifest_projects_table.py>`__,
+         `Warnings Filter <https://github.com/tiacsys/bridle/blob/v4.3-branch/doc/_extensions/bridle/warnings_filter.py>`__
+       |
+     - | **License:**
+       | Apache-2.0
+       | Permissive
+       |
+       | **Merge:**
+       | Conflicts
+       |
+       | **Manifest:**
+       | Compare
+       | DNM Labeling
+       |
+       | **Compliance:**
+       | BinaryFiles
+       | BoardYml
+       | Checkpatch
+       | ClangFormat
+       | DevicetreeBindings
+       | GitDiffCheck
+       | Gitlint
+       | Identity
+       | ImageSize
+       | KconfigBasic
+       | |nbsp| |nbsp| …NoModules
+       | KconfigHWMv2
+       | KeepSorted
+       | MaintainersFormat
+       | ModulesMaintainers
+       | Nits
+       | Pylint
+       | Ruff
+       | SphinxLint
+       | SysbuildKconfigBasic
+       | |nbsp| |nbsp| …NoModules
+       | TextEncoding
+       | YAMLLint
+       |
+       | **Tests:**
+       | Samples Integration
+       | Shield Integration
+       | HiL Integration
+       | Upstream Tests
+
+   * - ..
+       ..
+       .. Bridle v4.2
+       ..
+       ..
        | `4.2 <br42_>`_ (`4.2 <zr42_>`_)
        |
        | `4.2.0 <br420_>`_ (`4.2.0 <zr420_>`_)
@@ -1651,7 +1798,7 @@ List of used third-party components per release
 
 .. list-table::
    :align: center
-   :widths: 10 25 25 50 50 50 50 50 50
+   :widths: 75 50 50 50 50 50 50 50 50
    :header-rows: 1
    :stub-columns: 3
 
@@ -1675,6 +1822,107 @@ List of used third-party components per release
 
    * - ..
        ..
+       .. Bridle v4.3
+       ..
+       ..
+       | `4.3 <br43_>`_
+       | :sup:`2025-12`
+       |
+       |
+       | `RN <br43rn_>`_
+       | `RQ <br43rqt_>`_
+       | `GS <br43gs_>`_
+       |
+       | CANnectivity [#]_
+       |
+       | `GS <cannectivity13gs_>`_
+       |
+     - .. West
+       | `1.4.0 <west140_>`_
+       | :sup:`2025-05`
+       |
+       |
+       | `RN <west140rn_>`_
+       |
+       |
+     - .. Zephyr
+       | `4.3 <zr43_>`_
+       | :sup:`2025-11`
+       |
+       | $\\small\\textcolor{green}{\\textsf{2026-10}}$
+       | `RN <zr43rn_>`_
+       |
+       | `GS <zr43gs_>`_
+       |
+     - .. west list | grep hal
+       | libmetal
+       | CMSIS v6
+       | CMSIS v5
+       |
+       | ADI
+       | Altera
+       | Ambiq
+       | Bouffalo Lab
+       | Espressif
+       | Ethos-U NPU
+       | GigaDevice
+       | Infineon
+       | Intel
+       | Microchip
+       | Nordic
+       | Nuvoton
+       | NXP
+       | OpenISA
+       | QuickLogic
+       | Renesas
+       | Raspberry Pico
+       | SiFli Technologies
+       | Silicon Labs
+       | ST
+       | STM32
+       | TDK
+       | Telink
+       | TI
+       | WinChipHead
+       | WürthElektronik
+       | Xtensa
+     - .. west list | grep lib
+       | HostAP
+       | OpenAMP
+       | OpenThread
+       | LoRaWANNode
+       | CANopenNode
+       | LVGL
+       | LC3Codec
+       | Picolibc
+       | ACPICA
+       | CHRE
+       | UBXLib (U-Blox)
+     - .. west list | grep crypto
+       .. west list | grep boot
+       .. west list | grep tee
+       | mbedTLS
+       |
+       | MCUboot
+       |
+       | TF-A
+       | TF-M
+       |
+       | TF-M Tests
+       | PSA Tests
+     - .. west list | grep fs
+       | FatFs
+       | LittleFs
+     - .. west list | grep debug
+       | Segger RTT/SV
+       | MIPI SyS-T
+     - .. west list | grep tools
+       | EDTT
+       | NETTools
+       |
+
+   * - ..
+       ..
        .. Bridle v4.2
        ..
        ..
@@ -1691,14 +1939,14 @@ List of used third-party components per release
        | :sup:`2025-05`
        |
        |
-       | `RN <west120rn_>`_
+       | `RN <west140rn_>`_
        |
        |
      - .. Zephyr
        | `4.2 <zr42_>`_
        | :sup:`2025-07`
+       | $\\large\\textcolor{red}{\\textsf{EOL}}$
        |
-       | $\\small\\textcolor{green}{\\textsf{2026-03}}$
        | `RN <zr42rn_>`_
        |
        | `GS <zr42gs_>`_
@@ -1768,6 +2016,7 @@ List of used third-party components per release
      - .. west list | grep tools
        | EDTT
        | NETTools
+       |
 
    * - ..
        ..
@@ -1787,14 +2036,14 @@ List of used third-party components per release
        | :sup:`2024-10`
        |
        |
-       | `RN <west120rn_>`_
+       | `RN <west130rn_>`_
        |
        |
      - .. Zephyr
        | `4.1 <zr41_>`_
        | :sup:`2025-03`
+       | $\\large\\textcolor{red}{\\textsf{EOL}}$
        |
-       | $\\small\\textcolor{green}{\\textsf{2025-11}}$
        | `RN <zr41rn_>`_
        |
        | `GS <zr41gs_>`_
@@ -1861,6 +2110,7 @@ List of used third-party components per release
      - .. west list | grep tools
        | EDTT
        | NETTools
+       |
 
    * - ..
        ..
@@ -1880,7 +2130,7 @@ List of used third-party components per release
        | :sup:`2024-10`
        |
        |
-       | `RN <west120rn_>`_
+       | `RN <west130rn_>`_
        |
        |
      - .. Zephyr
@@ -1953,6 +2203,7 @@ List of used third-party components per release
      - .. west list | grep tools
        | EDTT
        | NETTools
+       |
 
    * - ..
        ..
@@ -1972,7 +2223,7 @@ List of used third-party components per release
        | :sup:`2024-10`
        |
        |
-       | `RN <west120rn_>`_
+       | `RN <west130rn_>`_
        |
        |
      - .. Zephyr
@@ -2045,6 +2296,7 @@ List of used third-party components per release
      - .. west list | grep tools
        | EDTT
        | NETTools
+       |
 
    * - ..
        ..
@@ -2131,6 +2383,7 @@ List of used third-party components per release
      - .. west list | grep tools
        | EDTT
        | NETTools
+       |
 
    * - ..
        ..
@@ -2212,6 +2465,7 @@ List of used third-party components per release
      - .. west list | grep tools
        | EDTT
        | NETTools
+       |
 
    * - ..
        ..
@@ -2297,6 +2551,7 @@ List of used third-party components per release
      - .. west list | grep tools
        | EDTT
        | NETTools
+       |
 
    * - ..
        ..
@@ -2364,6 +2619,7 @@ List of used third-party components per release
      - .. west list | grep tools
        | EDTT
        | NETTools
+       |
 
    * - ..
        ..
@@ -2428,6 +2684,7 @@ List of used third-party components per release
      - .. west list | grep tools
        | EDTT
        | NETTools
+       |
 
    * - ..
        ..
@@ -2492,6 +2749,7 @@ List of used third-party components per release
      - .. west list | grep tools
        | EDTT
        | NETTools
+       |
 
    * - ..
        ..
@@ -2554,6 +2812,7 @@ List of used third-party components per release
      - .. west list | grep tools
        | EDTT
        | NETTools
+       |
 
    * - ..
        ..
@@ -2617,6 +2876,7 @@ List of used third-party components per release
      - .. west list | grep tools
        | EDTT
        | NETTools
+       |
 
    * - ..
        ..
@@ -2680,6 +2940,7 @@ List of used third-party components per release
      - .. west list | grep tools
        | EDTT
        | NETTools
+       |
 
    * - ..
        ..
@@ -2742,6 +3003,7 @@ List of used third-party components per release
      - .. west list | grep tools
        | EDTT
        | NETTools
+       |
 
 .. [#]
 
@@ -2756,20 +3018,74 @@ List of used third-party components per release
       - `Dashboards <https://github.com/zephyrproject-rtos/zephyr/wiki/Dashboards>`__
       - `Filters <https://github.com/zephyrproject-rtos/zephyr/wiki/Filters>`__
 
+.. [#]
+
+   :CANnectivity_: Hardware-agnostic USB to CAN Adapter Firmware
+
 List of required tools per release
 ==================================
 
 .. list-table::
    :align: center
-   :widths: 45 50 50 50 50
+   :widths: 50 50 50 50 50
    :header-rows: 1
    :stub-columns: 1
 
    * - Bridle_ (Zephyr_)
      - Python_
      - CMake_
-     - DTC_ (Device Tree Compiler)
+     - DTC_ (DT Compiler)
      - Zephyr SDK [#]_
+
+   * - ..
+       ..
+       .. Bridle v4.3
+       ..
+       ..
+       | `4.3 <br43_>`_ (`4.3 <zr43_>`_)
+       |
+       | `4.3.0 <br430_>`_ (`4.3.0 <zr430_>`_)
+       | :sup:`2025-12`
+
+     - :used: `3.12.0 <py3120_>`_ … `3.12.11 <py31211_>`_
+       :`Bridle <br42rqt_>`__: >= `3.12 <py3120_>`_
+       :`Zephyr <zr42lpy_>`__: >= `3.10 <py3100_>`_
+
+       .. rubric:: requires:
+
+       :West_:   `1.4.0 <west140_>`_
+       :Sphinx_: `8.2.3 <spx823_>`_
+
+     - :used: `3.20.5 <cm3205_>`_ … `4.2.1 <cm421_>`_
+       :`Bridle <br42rqt_>`__: >= `3.20.5 <cm3205_>`_
+       :`Zephyr <zr42lcm_>`__: >= `3.20.5 <cm3205_>`_
+
+       .. rubric:: requires:
+
+       :Ninja_:   `1.8.2 <ninja182_>`_ … `1.13.1 <ninja1131_>`_
+       :Doxygen_: >= `1.9.2 <dxg192_>`_
+
+     - :used: `1.4.7 <dtc147_>`_ … `1.7.1 <dtc171_>`_
+       :`Bridle <br42rqt_>`__: >= `1.4.6 <dtc146_>`_
+       :`Zephyr <zr42ldtc_>`__: >= `1.4.6 <dtc146_>`_
+
+     - :used: `0.17.0 <zrsdk0170_>`_ … `0.17.4 <zrsdk0174_>`_
+       :`Bridle <br42rqt_>`__: >= `0.17.0 <zrsdk0170_>`_
+       :`Zephyr <zr42lzrsdk_>`__: == `0.17.4 <zrsdk0174_>`_
+
+       .. rubric:: provides:
+
+       :Binutils_: 2.38\ :strong:`⨹`
+       :GCC_:      12.2.0\ :strong:`⨹`
+       :GDB_:      12.1\ :strong:`⨹`
+       :Newlib_:   3.3.0\ :strong:`⨹`
+       :Picolibc_: 1.8.10\ :strong:`⨹`
+       :DTC_:      `1.7.0 <dtc170_>`_
+       :QEMU_:     | `10.0.2 <qemu1002_>`_\ :strong:`⨹`
+                   | `7.0.0 <qemu700_>`_\ :strong:`⨹`
+                   | `8.2.7 <qemu827_>`_\ :strong:`⨹`
+       :OpenOCD_:  `0.12.0 <oocd0120_>`_\ :strong:`⨹`
+       :BOSSA_:    `1.9.1 <bossa191_>`_\ :strong:`⨹`
 
    * - ..
        ..
@@ -2785,7 +3101,7 @@ List of required tools per release
        :`Bridle <br42rqt_>`__: >= `3.12 <py3120_>`_
        :`Zephyr <zr42lpy_>`__: >= `3.10 <py3100_>`_
 
-       .. rubric:: provides:
+       .. rubric:: requires:
 
        :West_:   `1.4.0 <west140_>`_
        :Sphinx_: `8.2.3 <spx823_>`_
@@ -2835,7 +3151,7 @@ List of required tools per release
        :`Bridle <br41rqt_>`__: >= `3.12 <py3120_>`_
        :`Zephyr <zr41lpy_>`__: >= `3.10 <py3100_>`_
 
-       .. rubric:: provides:
+       .. rubric:: requires:
 
        :West_:   `1.3.0 <west130_>`_
        :Sphinx_: `8.2.3 <spx823_>`_
@@ -2884,7 +3200,7 @@ List of required tools per release
        :`Bridle <br40rqt_>`__: >= `3.12 <py3120_>`_
        :`Zephyr <zr40lpy_>`__: >= `3.10 <py3100_>`_
 
-       .. rubric:: provides:
+       .. rubric:: requires:
 
        :West_:   `1.3.0 <west130_>`_
        :Sphinx_: `8.2.3 <spx823_>`_
@@ -2935,7 +3251,7 @@ List of required tools per release
        :`Bridle <br37rqt_>`__: >= `3.10 <py3100_>`_
        :`Zephyr <zr37lpy_>`__: >= `3.10 <py3100_>`_
 
-       .. rubric:: provides:
+       .. rubric:: requires:
 
        :West_:   `1.3.0 <west130_>`_
        :Sphinx_: `7.4.7 <spx747_>`_
@@ -2986,7 +3302,7 @@ List of required tools per release
        :`Bridle <br36rqt_>`__: >= `3.8 <py380_>`_
        :`Zephyr <zr36lpy_>`__: >= `3.8 <py380_>`_
 
-       .. rubric:: provides:
+       .. rubric:: requires:
 
        :West_:   `1.2.0 <west120_>`_
        :Sphinx_: `7.1.2 <spx712_>`_
@@ -3037,7 +3353,7 @@ List of required tools per release
        :`Bridle <br35rqt_>`__: >= `3.8 <py380_>`_
        :`Zephyr <zr35lpy_>`__: >= `3.8 <py380_>`_
 
-       .. rubric:: provides:
+       .. rubric:: requires:
 
        :West_:   `1.2.0 <west120_>`_
        :Sphinx_: `7.1.2 <spx712_>`_
@@ -3088,7 +3404,7 @@ List of required tools per release
        :`Bridle <br34rqt_>`__: >= `3.8 <py380_>`_
        :`Zephyr <zr34lpy_>`__: >= `3.8 <py380_>`_
 
-       .. rubric:: provides:
+       .. rubric:: requires:
 
        :West_:   `1.0.1 <west101_>`_
        :Sphinx_: `5.3.0 <spx530_>`_
@@ -3139,7 +3455,7 @@ List of required tools per release
        :`Bridle <br33rqt_>`__: >= `3.8 <py380_>`_
        :`Zephyr <zr33lpy_>`__: >= `3.8 <py380_>`_
 
-       .. rubric:: provides:
+       .. rubric:: requires:
 
        :West_:   `1.0.1 <west101_>`_
        :Sphinx_: `5.3.0 <spx530_>`_
@@ -3187,7 +3503,7 @@ List of required tools per release
        :`Bridle <br32rqt_>`__: >= `3.8 <py380_>`_
        :`Zephyr <zr32lpy_>`__: >= `3.8 <py380_>`_
 
-       .. rubric:: provides:
+       .. rubric:: requires:
 
        :West_:   `1.0.1 <west101_>`_
        :Sphinx_: `5.3.0 <spx530_>`_
@@ -3235,7 +3551,7 @@ List of required tools per release
        :`Bridle <br31rqt_>`__: >= `3.8 <py380_>`_
        :`Zephyr <zr31lpy_>`__: >= `3.6 <py360_>`_
 
-       .. rubric:: provides:
+       .. rubric:: requires:
 
        :West_:   `0.14.0 <west0140_>`_
        :Sphinx_: `4.5.0 <spx450_>`_
@@ -3285,7 +3601,7 @@ List of required tools per release
        :`Bridle <br30rqt_>`__: >= `3.8 <py380_>`_
        :`Zephyr <zr30lpy_>`__: >= `3.6 <py360_>`_
 
-       .. rubric:: provides:
+       .. rubric:: requires:
 
        :West_:   `0.14.0 <west0140_>`_
        :Sphinx_: `4.5.0 <spx450_>`_
@@ -3333,7 +3649,7 @@ List of required tools per release
        :`Bridle <br27rqt_>`__: >= `3.6 <py360_>`_
        :`Zephyr <zr27lpy_>`__: >= `3.6 <py360_>`_
 
-       .. rubric:: provides:
+       .. rubric:: requires:
 
        :West_:   `0.12.0 <west0120_>`_
        :Sphinx_: `4.5.0 <spx450_>`_
@@ -3381,7 +3697,7 @@ List of required tools per release
        :`Bridle <br26rqt_>`__: >= `3.6 <py360_>`_
        :`Zephyr <zr26lpy_>`__: >= `3.6 <py360_>`_
 
-       .. rubric:: provides:
+       .. rubric:: requires:
 
        :West_:   `0.12.0 <west0120_>`_
        :Sphinx_: `3.5.4 <spx354_>`_
@@ -3428,7 +3744,7 @@ List of required tools per release
        :`Bridle <br25rqt_>`__: >= `3.6 <py360_>`_
        :`Zephyr <zr25lpy_>`__: >= `3.6 <py360_>`_
 
-       .. rubric:: provides:
+       .. rubric:: requires:
 
        :West_:   `0.10.1 <west0101_>`_
        :Sphinx_: `3.3.1 <spx331_>`_
@@ -6899,6 +7215,12 @@ List of required tools per release
 .. _br42rn: https://bridle.tiac-systems.net/doc/4.2/bridle/release_notes.html
 .. _br42gs: https://bridle.tiac-systems.net/doc/4.2/bridle/getting_started.html
 .. _br42rqt: https://bridle.tiac-systems.net/doc/4.2/bridle/gs_recommended_versions.html#required-tools
+.. Bridle v4.3
+.. _br43: https://bridle.tiac-systems.net/doc/4.3/bridle/index.html
+.. _br430: https://bridle.tiac-systems.net/doc/4.3.0/bridle/index.html
+.. _br43rn: https://bridle.tiac-systems.net/doc/4.3/bridle/release_notes.html
+.. _br43gs: https://bridle.tiac-systems.net/doc/4.3/bridle/getting_started.html
+.. _br43rqt: https://bridle.tiac-systems.net/doc/4.3/bridle/gs_recommended_versions.html#required-tools
 
 .. |Clang| replace:: *Clang*
 .. _Clang: https://clang.llvm.org/
@@ -6916,6 +7238,7 @@ List of required tools per release
 .. _cm3284: https://github.com/Kitware/CMake/releases/tag/v3.28.4
 .. _cm3286: https://github.com/Kitware/CMake/releases/tag/v3.28.6
 .. _cm411: https://github.com/Kitware/CMake/releases/tag/v4.1.1
+.. _cm421: https://github.com/Kitware/CMake/releases/tag/v4.2.1
 
 .. _Doxygen: https://www.doxygen.nl/
 .. _dxg180: https://github.com/doxygen/doxygen/releases/tag/Release_1_8_0
@@ -7542,6 +7865,15 @@ List of required tools per release
 .. _zr42lcm: https://bridle.tiac-systems.net/doc/4.2/zephyr/develop/getting_started/installation_linux.html#cmake
 .. _zr42ldtc: https://bridle.tiac-systems.net/doc/4.2/zephyr/develop/getting_started/installation_linux.html#dtc-device-tree-compiler
 .. _zr42lzrsdk: https://bridle.tiac-systems.net/doc/4.2/zephyr/develop/getting_started/installation_linux.html#install-the-zephyr-software-development-kit-sdk
+.. Zephyr v4.3
+.. _zr43: https://bridle.tiac-systems.net/doc/4.3/zephyr/index.html
+.. _zr430: https://bridle.tiac-systems.net/doc/4.3.0/zephyr/index.html
+.. _zr43rn: https://bridle.tiac-systems.net/doc/4.3/zephyr/releases/index.html
+.. _zr43gs: https://bridle.tiac-systems.net/doc/4.3/zephyr/develop/getting_started/index.html
+.. _zr43lpy: https://bridle.tiac-systems.net/doc/4.3/zephyr/develop/getting_started/installation_linux.html#python
+.. _zr43lcm: https://bridle.tiac-systems.net/doc/4.3/zephyr/develop/getting_started/installation_linux.html#cmake
+.. _zr43ldtc: https://bridle.tiac-systems.net/doc/4.3/zephyr/develop/getting_started/installation_linux.html#dtc-device-tree-compiler
+.. _zr43lzrsdk: https://bridle.tiac-systems.net/doc/4.3/zephyr/develop/getting_started/installation_linux.html#install-the-zephyr-software-development-kit-sdk
 
 .. _`Zephyr SDK`: https://github.com/zephyrproject-rtos/sdk-ng?tab=readme-ov-file
 .. _zrsdk0100: https://github.com/zephyrproject-rtos/sdk-ng/releases/tag/v0.10.0
@@ -7581,6 +7913,10 @@ List of required tools per release
 .. _zrsdk0172: https://github.com/zephyrproject-rtos/sdk-ng/releases/tag/v0.17.2
 .. _zrsdk0173: https://github.com/zephyrproject-rtos/sdk-ng/releases/tag/v0.17.3
 .. _zrsdk0174: https://github.com/zephyrproject-rtos/sdk-ng/releases/tag/v0.17.4
+
+.. _CANnectivity: https://cannectivity.org/
+.. CANnectivity v1.3
+.. _cannectivity13gs: https://bridle.tiac-systems.net/doc/4.3/cannectivity/getting_started.html
 
 .. ........................................................................................
 
